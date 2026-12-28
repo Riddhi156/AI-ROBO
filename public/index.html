@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Robo Advisor</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <h1>Robo Advisor</h1>
+    <p id="meta">Loading…</p>
+  </header>
+  <p class="notice">Educational demo, not investment advice. All trades are simulated paper trades.</p>
+  <main>
+    <section class="card">
+      <h2>Build a portfolio</h2>
+      <form id="form">
+        <label>Amount (USD)
+          <input id="amount" type="number" min="100" step="any" value="10000" required>
+        </label>
+        <label>Risk profile
+          <select id="risk">
+            <option value="conservative">Conservative</option>
+            <option value="moderate" selected>Moderate</option>
+            <option value="aggressive">Aggressive</option>
+          </select>
+        </label>
+        <button>Optimise</button>
+      </form>
+      <p id="summary" role="status"></p>
+      <div class="scroll"><table id="holdings"></table></div>
+    </section>
+
+    <section class="card">
+      <h2>Paper account</h2>
+      <p id="account"></p>
+      <button id="trade">Trade to the target portfolio</button>
+      <button id="reset" class="secondary">Reset account</button>
+      <div class="scroll"><table id="orders"></table></div>
+    </section>
+
+    <section class="card wide">
+      <h2>Strategy vs actual market (cumulative return)</h2>
+      <div id="legend"></div>
+      <svg id="chart" viewBox="0 0 900 340" role="img" aria-label="Cumulative return chart"></svg>
+      <div class="scroll"><table id="performance"></table></div>
+      <p class="hint">The table covers only the held-out test period, after the dashed line. The stock list is
+        today's 50 largest companies, which flatters every backtest that uses it.</p>
+    </section>
+
+    <section class="card wide" id="chat">
+      <h2>Ask the advisor</h2>
+      <div id="log" aria-live="polite"></div>
+      <form id="ask">
+        <input id="message" maxlength="500" placeholder="Why NVDA?  ·  invest $5,000 aggressive"
+               aria-label="Message" required>
+        <button>Send</button>
+      </form>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+.venv
+data
+reports
+notebooks
+robo
+scripts
+tests
+docs
+dialogflow
+cloud
+requirements-train.txt
+__pycache__
+.env*
+.claude

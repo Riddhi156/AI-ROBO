@@ -1,0 +1,7 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {"name": "robo-advisor", "runtimeExecutable": "./.venv/Scripts/python.exe",
+     "runtimeArgs": ["scripts/dev_server.py"], "port": 3000}
+  ]
+}

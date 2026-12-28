@@ -1,0 +1,11 @@
+numpy>=2.0
+pandas>=2.2
+pyarrow
+scikit-learn>=1.10
+xgboost>=3.0
+matplotlib
+yfinance>=1.0
+requests
+nbformat
+nbclient
+ipykernel
